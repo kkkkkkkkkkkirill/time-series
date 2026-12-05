@@ -1,0 +1,307 @@
+model,as_of,method,residual_rows,shrinkage_lambda,clipped_leaves,unbiased_SGS_eq_S
+Naive,2011-08-06,BU,33,,0,True
+Naive,2011-08-06,TD,33,,0,False
+Naive,2011-08-06,OLS,33,,0,True
+Naive,2011-08-06,WLS-struct,33,,0,True
+Naive,2011-08-06,WLS-var,33,,0,True
+Naive,2011-08-06,MinT-shrink,33,0.168905,0,True
+ETS,2011-08-06,BU,34,,0,True
+ETS,2011-08-06,TD,34,,0,False
+ETS,2011-08-06,OLS,34,,0,True
+ETS,2011-08-06,WLS-struct,34,,0,True
+ETS,2011-08-06,WLS-var,34,,0,True
+ETS,2011-08-06,MinT-shrink,34,0.186236,0,True
+Gradient Boosting,2011-08-06,BU,31,,0,True
+Gradient Boosting,2011-08-06,TD,31,,0,False
+Gradient Boosting,2011-08-06,OLS,31,,0,True
+Gradient Boosting,2011-08-06,WLS-struct,31,,0,True
+Gradient Boosting,2011-08-06,WLS-var,31,,0,True
+Gradient Boosting,2011-08-06,MinT-shrink,31,0.348037,0,True
+Naive,2011-08-13,BU,34,,0,True
+Naive,2011-08-13,TD,34,,0,False
+Naive,2011-08-13,OLS,34,,0,True
+Naive,2011-08-13,WLS-struct,34,,0,True
+Naive,2011-08-13,WLS-var,34,,0,True
+Naive,2011-08-13,MinT-shrink,34,0.163224,0,True
+ETS,2011-08-13,BU,35,,0,True
+ETS,2011-08-13,TD,35,,0,False
+ETS,2011-08-13,OLS,35,,0,True
+ETS,2011-08-13,WLS-struct,35,,0,True
+ETS,2011-08-13,WLS-var,35,,0,True
+ETS,2011-08-13,MinT-shrink,35,0.176414,0,True
+Gradient Boosting,2011-08-13,BU,32,,0,True
+Gradient Boosting,2011-08-13,TD,32,,0,False
+Gradient Boosting,2011-08-13,OLS,32,,0,True
+Gradient Boosting,2011-08-13,WLS-struct,32,,0,True
+Gradient Boosting,2011-08-13,WLS-var,32,,0,True
+Gradient Boosting,2011-08-13,MinT-shrink,32,0.345443,0,True
+Naive,2011-08-20,BU,35,,0,True
+Naive,2011-08-20,TD,35,,0,False
+Naive,2011-08-20,OLS,35,,0,True
+Naive,2011-08-20,WLS-struct,35,,0,True
+Naive,2011-08-20,WLS-var,35,,0,True
+Naive,2011-08-20,MinT-shrink,35,0.151534,0,True
+ETS,2011-08-20,BU,36,,0,True
+ETS,2011-08-20,TD,36,,0,False
+ETS,2011-08-20,OLS,36,,0,True
+ETS,2011-08-20,WLS-struct,36,,0,True
+ETS,2011-08-20,WLS-var,36,,0,True
+ETS,2011-08-20,MinT-shrink,36,0.173739,0,True
+Gradient Boosting,2011-08-20,BU,33,,0,True
+Gradient Boosting,2011-08-20,TD,33,,0,False
+Gradient Boosting,2011-08-20,OLS,33,,1,True
+Gradient Boosting,2011-08-20,WLS-struct,33,,0,True
+Gradient Boosting,2011-08-20,WLS-var,33,,0,True
+Gradient Boosting,2011-08-20,MinT-shrink,33,0.335427,0,True
+Naive,2011-08-27,BU,36,,0,True
+Naive,2011-08-27,TD,36,,0,False
+Naive,2011-08-27,OLS,36,,0,True
+Naive,2011-08-27,WLS-struct,36,,0,True
+Naive,2011-08-27,WLS-var,36,,0,True
+Naive,2011-08-27,MinT-shrink,36,0.147087,0,True
+ETS,2011-08-27,BU,37,,0,True
+ETS,2011-08-27,TD,37,,0,False
+ETS,2011-08-27,OLS,37,,0,True
+ETS,2011-08-27,WLS-struct,37,,0,True
+ETS,2011-08-27,WLS-var,37,,0,True
+ETS,2011-08-27,MinT-shrink,37,0.167599,0,True
+Gradient Boosting,2011-08-27,BU,34,,0,True
+Gradient Boosting,2011-08-27,TD,34,,0,False
+Gradient Boosting,2011-08-27,OLS,34,,0,True
+Gradient Boosting,2011-08-27,WLS-struct,34,,0,True
+Gradient Boosting,2011-08-27,WLS-var,34,,0,True
+Gradient Boosting,2011-08-27,MinT-shrink,34,0.309529,0,True
+Naive,2011-09-03,BU,37,,0,True
+Naive,2011-09-03,TD,37,,0,False
+Naive,2011-09-03,OLS,37,,0,True
+Naive,2011-09-03,WLS-struct,37,,0,True
+Naive,2011-09-03,WLS-var,37,,0,True
+Naive,2011-09-03,MinT-shrink,37,0.138019,0,True
+ETS,2011-09-03,BU,38,,0,True
+ETS,2011-09-03,TD,38,,0,False
+ETS,2011-09-03,OLS,38,,0,True
+ETS,2011-09-03,WLS-struct,38,,0,True
+ETS,2011-09-03,WLS-var,38,,0,True
+ETS,2011-09-03,MinT-shrink,38,0.160643,0,True
+Gradient Boosting,2011-09-03,BU,35,,0,True
+Gradient Boosting,2011-09-03,TD,35,,0,False
+Gradient Boosting,2011-09-03,OLS,35,,0,True
+Gradient Boosting,2011-09-03,WLS-struct,35,,0,True
+Gradient Boosting,2011-09-03,WLS-var,35,,0,True
+Gradient Boosting,2011-09-03,MinT-shrink,35,0.29598,0,True
+Naive,2011-09-10,BU,38,,0,True
+Naive,2011-09-10,TD,38,,0,False
+Naive,2011-09-10,OLS,38,,0,True
+Naive,2011-09-10,WLS-struct,38,,0,True
+Naive,2011-09-10,WLS-var,38,,0,True
+Naive,2011-09-10,MinT-shrink,38,0.138993,0,True
+ETS,2011-09-10,BU,39,,0,True
+ETS,2011-09-10,TD,39,,0,False
+ETS,2011-09-10,OLS,39,,0,True
+ETS,2011-09-10,WLS-struct,39,,0,True
+ETS,2011-09-10,WLS-var,39,,0,True
+ETS,2011-09-10,MinT-shrink,39,0.155042,0,True
+Gradient Boosting,2011-09-10,BU,36,,0,True
+Gradient Boosting,2011-09-10,TD,36,,0,False
+Gradient Boosting,2011-09-10,OLS,36,,0,True
+Gradient Boosting,2011-09-10,WLS-struct,36,,0,True
+Gradient Boosting,2011-09-10,WLS-var,36,,0,True
+Gradient Boosting,2011-09-10,MinT-shrink,36,0.28551,0,True
+Naive,2011-09-17,BU,39,,0,True
+Naive,2011-09-17,TD,39,,0,False
+Naive,2011-09-17,OLS,39,,0,True
+Naive,2011-09-17,WLS-struct,39,,0,True
+Naive,2011-09-17,WLS-var,39,,0,True
+Naive,2011-09-17,MinT-shrink,39,0.137966,0,True
+ETS,2011-09-17,BU,40,,0,True
+ETS,2011-09-17,TD,40,,0,False
+ETS,2011-09-17,OLS,40,,0,True
+ETS,2011-09-17,WLS-struct,40,,0,True
+ETS,2011-09-17,WLS-var,40,,0,True
+ETS,2011-09-17,MinT-shrink,40,0.15575,0,True
+Gradient Boosting,2011-09-17,BU,37,,0,True
+Gradient Boosting,2011-09-17,TD,37,,0,False
+Gradient Boosting,2011-09-17,OLS,37,,0,True
+Gradient Boosting,2011-09-17,WLS-struct,37,,0,True
+Gradient Boosting,2011-09-17,WLS-var,37,,0,True
+Gradient Boosting,2011-09-17,MinT-shrink,37,0.290191,0,True
+Naive,2011-09-24,BU,40,,0,True
+Naive,2011-09-24,TD,40,,0,False
+Naive,2011-09-24,OLS,40,,0,True
+Naive,2011-09-24,WLS-struct,40,,0,True
+Naive,2011-09-24,WLS-var,40,,0,True
+Naive,2011-09-24,MinT-shrink,40,0.136778,0,True
+ETS,2011-09-24,BU,41,,0,True
+ETS,2011-09-24,TD,41,,0,False
+ETS,2011-09-24,OLS,41,,0,True
+ETS,2011-09-24,WLS-struct,41,,0,True
+ETS,2011-09-24,WLS-var,41,,0,True
+ETS,2011-09-24,MinT-shrink,41,0.149419,0,True
+Gradient Boosting,2011-09-24,BU,38,,0,True
+Gradient Boosting,2011-09-24,TD,38,,0,False
+Gradient Boosting,2011-09-24,OLS,38,,0,True
+Gradient Boosting,2011-09-24,WLS-struct,38,,0,True
+Gradient Boosting,2011-09-24,WLS-var,38,,0,True
+Gradient Boosting,2011-09-24,MinT-shrink,38,0.279204,0,True
+Naive,2011-10-01,BU,41,,0,True
+Naive,2011-10-01,TD,41,,0,False
+Naive,2011-10-01,OLS,41,,0,True
+Naive,2011-10-01,WLS-struct,41,,0,True
+Naive,2011-10-01,WLS-var,41,,0,True
+Naive,2011-10-01,MinT-shrink,41,0.130474,0,True
+ETS,2011-10-01,BU,42,,0,True
+ETS,2011-10-01,TD,42,,0,False
+ETS,2011-10-01,OLS,42,,0,True
+ETS,2011-10-01,WLS-struct,42,,0,True
+ETS,2011-10-01,WLS-var,42,,0,True
+ETS,2011-10-01,MinT-shrink,42,0.148648,0,True
+Gradient Boosting,2011-10-01,BU,39,,0,True
+Gradient Boosting,2011-10-01,TD,39,,0,False
+Gradient Boosting,2011-10-01,OLS,39,,0,True
+Gradient Boosting,2011-10-01,WLS-struct,39,,0,True
+Gradient Boosting,2011-10-01,WLS-var,39,,0,True
+Gradient Boosting,2011-10-01,MinT-shrink,39,0.273686,0,True
+Naive,2011-10-08,BU,42,,0,True
+Naive,2011-10-08,TD,42,,0,False
+Naive,2011-10-08,OLS,42,,0,True
+Naive,2011-10-08,WLS-struct,42,,0,True
+Naive,2011-10-08,WLS-var,42,,0,True
+Naive,2011-10-08,MinT-shrink,42,0.128148,0,True
+ETS,2011-10-08,BU,43,,0,True
+ETS,2011-10-08,TD,43,,0,False
+ETS,2011-10-08,OLS,43,,0,True
+ETS,2011-10-08,WLS-struct,43,,0,True
+ETS,2011-10-08,WLS-var,43,,0,True
+ETS,2011-10-08,MinT-shrink,43,0.155987,0,True
+Gradient Boosting,2011-10-08,BU,40,,0,True
+Gradient Boosting,2011-10-08,TD,40,,0,False
+Gradient Boosting,2011-10-08,OLS,40,,0,True
+Gradient Boosting,2011-10-08,WLS-struct,40,,0,True
+Gradient Boosting,2011-10-08,WLS-var,40,,0,True
+Gradient Boosting,2011-10-08,MinT-shrink,40,0.288911,0,True
+Naive,2011-10-15,BU,43,,0,True
+Naive,2011-10-15,TD,43,,0,False
+Naive,2011-10-15,OLS,43,,0,True
+Naive,2011-10-15,WLS-struct,43,,0,True
+Naive,2011-10-15,WLS-var,43,,0,True
+Naive,2011-10-15,MinT-shrink,43,0.124817,0,True
+ETS,2011-10-15,BU,44,,0,True
+ETS,2011-10-15,TD,44,,0,False
+ETS,2011-10-15,OLS,44,,0,True
+ETS,2011-10-15,WLS-struct,44,,0,True
+ETS,2011-10-15,WLS-var,44,,0,True
+ETS,2011-10-15,MinT-shrink,44,0.152756,0,True
+Gradient Boosting,2011-10-15,BU,41,,0,True
+Gradient Boosting,2011-10-15,TD,41,,0,False
+Gradient Boosting,2011-10-15,OLS,41,,1,True
+Gradient Boosting,2011-10-15,WLS-struct,41,,0,True
+Gradient Boosting,2011-10-15,WLS-var,41,,0,True
+Gradient Boosting,2011-10-15,MinT-shrink,41,0.286205,0,True
+Naive,2011-10-22,BU,44,,0,True
+Naive,2011-10-22,TD,44,,0,False
+Naive,2011-10-22,OLS,44,,0,True
+Naive,2011-10-22,WLS-struct,44,,0,True
+Naive,2011-10-22,WLS-var,44,,0,True
+Naive,2011-10-22,MinT-shrink,44,0.125588,0,True
+ETS,2011-10-22,BU,45,,0,True
+ETS,2011-10-22,TD,45,,0,False
+ETS,2011-10-22,OLS,45,,0,True
+ETS,2011-10-22,WLS-struct,45,,0,True
+ETS,2011-10-22,WLS-var,45,,0,True
+ETS,2011-10-22,MinT-shrink,45,0.152985,0,True
+Gradient Boosting,2011-10-22,BU,42,,0,True
+Gradient Boosting,2011-10-22,TD,42,,0,False
+Gradient Boosting,2011-10-22,OLS,42,,0,True
+Gradient Boosting,2011-10-22,WLS-struct,42,,0,True
+Gradient Boosting,2011-10-22,WLS-var,42,,0,True
+Gradient Boosting,2011-10-22,MinT-shrink,42,0.275987,0,True
+Naive,2011-10-29,BU,45,,0,True
+Naive,2011-10-29,TD,45,,0,False
+Naive,2011-10-29,OLS,45,,0,True
+Naive,2011-10-29,WLS-struct,45,,0,True
+Naive,2011-10-29,WLS-var,45,,0,True
+Naive,2011-10-29,MinT-shrink,45,0.126187,0,True
+ETS,2011-10-29,BU,46,,0,True
+ETS,2011-10-29,TD,46,,0,False
+ETS,2011-10-29,OLS,46,,0,True
+ETS,2011-10-29,WLS-struct,46,,0,True
+ETS,2011-10-29,WLS-var,46,,0,True
+ETS,2011-10-29,MinT-shrink,46,0.153916,0,True
+Gradient Boosting,2011-10-29,BU,43,,0,True
+Gradient Boosting,2011-10-29,TD,43,,0,False
+Gradient Boosting,2011-10-29,OLS,43,,0,True
+Gradient Boosting,2011-10-29,WLS-struct,43,,0,True
+Gradient Boosting,2011-10-29,WLS-var,43,,0,True
+Gradient Boosting,2011-10-29,MinT-shrink,43,0.278566,0,True
+Naive,2011-11-05,BU,46,,0,True
+Naive,2011-11-05,TD,46,,0,False
+Naive,2011-11-05,OLS,46,,0,True
+Naive,2011-11-05,WLS-struct,46,,0,True
+Naive,2011-11-05,WLS-var,46,,0,True
+Naive,2011-11-05,MinT-shrink,46,0.126647,0,True
+ETS,2011-11-05,BU,47,,0,True
+ETS,2011-11-05,TD,47,,0,False
+ETS,2011-11-05,OLS,47,,0,True
+ETS,2011-11-05,WLS-struct,47,,0,True
+ETS,2011-11-05,WLS-var,47,,0,True
+ETS,2011-11-05,MinT-shrink,47,0.15313,0,True
+Gradient Boosting,2011-11-05,BU,44,,0,True
+Gradient Boosting,2011-11-05,TD,44,,0,False
+Gradient Boosting,2011-11-05,OLS,44,,0,True
+Gradient Boosting,2011-11-05,WLS-struct,44,,0,True
+Gradient Boosting,2011-11-05,WLS-var,44,,0,True
+Gradient Boosting,2011-11-05,MinT-shrink,44,0.280035,0,True
+Naive,2011-11-12,BU,47,,0,True
+Naive,2011-11-12,TD,47,,0,False
+Naive,2011-11-12,OLS,47,,0,True
+Naive,2011-11-12,WLS-struct,47,,0,True
+Naive,2011-11-12,WLS-var,47,,0,True
+Naive,2011-11-12,MinT-shrink,47,0.11934,0,True
+ETS,2011-11-12,BU,48,,0,True
+ETS,2011-11-12,TD,48,,0,False
+ETS,2011-11-12,OLS,48,,0,True
+ETS,2011-11-12,WLS-struct,48,,0,True
+ETS,2011-11-12,WLS-var,48,,0,True
+ETS,2011-11-12,MinT-shrink,48,0.14459,0,True
+Gradient Boosting,2011-11-12,BU,45,,0,True
+Gradient Boosting,2011-11-12,TD,45,,0,False
+Gradient Boosting,2011-11-12,OLS,45,,0,True
+Gradient Boosting,2011-11-12,WLS-struct,45,,0,True
+Gradient Boosting,2011-11-12,WLS-var,45,,0,True
+Gradient Boosting,2011-11-12,MinT-shrink,45,0.256336,0,True
+Naive,2011-11-19,BU,48,,0,True
+Naive,2011-11-19,TD,48,,0,False
+Naive,2011-11-19,OLS,48,,0,True
+Naive,2011-11-19,WLS-struct,48,,0,True
+Naive,2011-11-19,WLS-var,48,,0,True
+Naive,2011-11-19,MinT-shrink,48,0.118374,0,True
+ETS,2011-11-19,BU,49,,0,True
+ETS,2011-11-19,TD,49,,0,False
+ETS,2011-11-19,OLS,49,,0,True
+ETS,2011-11-19,WLS-struct,49,,0,True
+ETS,2011-11-19,WLS-var,49,,0,True
+ETS,2011-11-19,MinT-shrink,49,0.144293,0,True
+Gradient Boosting,2011-11-19,BU,46,,0,True
+Gradient Boosting,2011-11-19,TD,46,,0,False
+Gradient Boosting,2011-11-19,OLS,46,,0,True
+Gradient Boosting,2011-11-19,WLS-struct,46,,0,True
+Gradient Boosting,2011-11-19,WLS-var,46,,0,True
+Gradient Boosting,2011-11-19,MinT-shrink,46,0.248334,0,True
+Naive,2011-11-26,BU,49,,0,True
+Naive,2011-11-26,TD,49,,0,False
+Naive,2011-11-26,OLS,49,,0,True
+Naive,2011-11-26,WLS-struct,49,,0,True
+Naive,2011-11-26,WLS-var,49,,0,True
+Naive,2011-11-26,MinT-shrink,49,0.118863,0,True
+ETS,2011-11-26,BU,50,,0,True
+ETS,2011-11-26,TD,50,,0,False
+ETS,2011-11-26,OLS,50,,0,True
+ETS,2011-11-26,WLS-struct,50,,0,True
+ETS,2011-11-26,WLS-var,50,,0,True
+ETS,2011-11-26,MinT-shrink,50,0.147577,0,True
+Gradient Boosting,2011-11-26,BU,47,,0,True
+Gradient Boosting,2011-11-26,TD,47,,0,False
+Gradient Boosting,2011-11-26,OLS,47,,0,True
+Gradient Boosting,2011-11-26,WLS-struct,47,,0,True
+Gradient Boosting,2011-11-26,WLS-var,47,,0,True
+Gradient Boosting,2011-11-26,MinT-shrink,47,0.247698,0,True

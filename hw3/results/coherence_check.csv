@@ -1,0 +1,22 @@
+model,method,forecasts,max_gap,mean_gap,coherent
+Naive,Base,108,4.547e-13,1.263e-14,True
+Naive,BU,108,4.547e-13,1.474e-14,True
+Naive,TD,108,1.819e-12,2.084e-13,True
+Naive,OLS,108,1.819e-12,9.684e-14,True
+Naive,WLS-struct,108,9.095e-13,1.179e-13,True
+Naive,WLS-var,108,4.547e-13,4.737e-14,True
+Naive,MinT-shrink,108,3.638e-12,2.637e-13,True
+ETS,Base,108,4.417e+02,7.264e+01,False
+ETS,BU,108,1.819e-12,1.768e-13,True
+ETS,TD,108,1.819e-12,1.890e-13,True
+ETS,OLS,108,1.819e-12,1.758e-13,True
+ETS,WLS-struct,108,1.819e-12,1.847e-13,True
+ETS,WLS-var,108,1.819e-12,2.205e-13,True
+ETS,MinT-shrink,108,1.819e-12,1.774e-13,True
+Gradient Boosting,Base,108,2.122e+03,4.301e+02,False
+Gradient Boosting,BU,108,1.819e-12,1.663e-13,True
+Gradient Boosting,TD,108,1.819e-12,1.637e-13,True
+Gradient Boosting,OLS,108,1.819e-12,1.837e-13,True
+Gradient Boosting,WLS-struct,108,1.819e-12,1.747e-13,True
+Gradient Boosting,WLS-var,108,1.819e-12,1.779e-13,True
+Gradient Boosting,MinT-shrink,108,2.728e-12,1.626e-13,True
