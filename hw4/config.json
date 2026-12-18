@@ -1,0 +1,28 @@
+{
+  "data": {
+    "start": "2010-12-01",
+    "end": "2011-12-08",
+    "min_train_positive_days": 8,
+    "recent_train_days": 56,
+    "active_share_cutoffs": [0.10, 0.25]
+  },
+  "protocol": {
+    "horizon": 14,
+    "context": 56,
+    "validation_origins": 4,
+    "test_origins": 4,
+    "train_stride": 2
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 2048,
+    "max_epochs": 16,
+    "patience": 4,
+    "min_delta": 0.0001,
+    "weight_decay": 0.0001,
+    "candidates": [
+      {"name": "MLP-64", "width": 64, "dropout": 0.05, "learning_rate": 0.002},
+      {"name": "MLP-128", "width": 128, "dropout": 0.10, "learning_rate": 0.001}
+    ]
+  }
+}
